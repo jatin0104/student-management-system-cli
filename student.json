@@ -1,0 +1,60 @@
+[
+    {
+        "id": 101,
+        "name": "Aarav Sharma",
+        "age": 16,
+        "grade": "11th",
+        "enrolled": true,
+        "courses": [
+            "Mathematics",
+            "Physics",
+            "Computer Science"
+        ],
+        "scores": {
+            "math": 92,
+            "physics": 88,
+            "computerScience": 96
+        },
+        "guardian": {
+            "name": "Rajesh Sharma",
+            "phone": "+91-9876543210"
+        }
+    },
+    {
+        "id": 102,
+        "name": "Ananya Verma",
+        "age": 15,
+        "grade": "10th",
+        "enrolled": true,
+        "courses": [
+            "English",
+            "Biology",
+            "Chemistry"
+        ],
+        "scores": {
+            "english": 94,
+            "biology": 89,
+            "chemistry": 85
+        },
+        "guardian": {
+            "name": "Sunita Verma",
+            "phone": "+91-9811223344"
+        }
+    },
+    {
+        "id": 103,
+        "name": "Rohan Nair",
+        "age": 17,
+        "grade": "12th",
+        "enrolled": false,
+        "courses": [
+            "Economics",
+            "Accountancy"
+        ],
+        "scores": {
+            "economics": 78,
+            "accountancy": 82
+        },
+        "guardian": null
+    }
+]
